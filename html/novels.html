@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novels Section</title>
+    <link rel="stylesheet" href="../css/novels.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="site-header2">
+        <a href="../html/index.html"
+          ><i class="fa-solid fa-arrow-left arrow"></i
+        ></a>
+        <button class="toggle-btn" id="theme-toggle">🌞</button>
+      </div>
+      <h1>Novels</h1>
+      <div class="logo"><img src="../images/logo.png" alt="logo" /></div>
+    </header>
+
+    <section class="novels-section">
+      <div class="novels-grid">
+        <div class="novel-card">
+          <a
+            href="https://www.mediafire.com/file/geecgax8c6ydtmn/(mktbtypdf.com)-الشيطان-يحكي.pdf/file"
+            ><img src="../images/book10jpg.jpg" alt="Book 1"
+          /></a>
+        </div>
+        <div class="novel-card">
+          <a
+            href="https://www.mediafire.com/file/5qnk7pmhrm636b3/(mktbtypdf.com)-منزل-السيدة-البدينة.pdf/file"
+            ><img src="/images/book9.jpg" alt="Book 1"
+          /></a>
+        </div>
+        <div class="novel-card">
+          <a
+            href="https://www.mediafire.com/file/pmgs251sksgnh6e/(mktbtypdf.com)-زائر-منتصف-الليل.pdf/file"
+          >
+            <img src="/images/book27.jpg" alt="Book 1"
+          /></a>
+        </div>
+        <div class="novel-card">
+          <a
+            href="https://www.mediafire.com/file/tuoafhggiyas7kd/(mktbtypdf.com)-1984.pdf/file"
+            ><img src="/images/book7.jpg" alt="Book 1"
+          /></a>
+        </div>
+        <div class="novel-card">
+          <a
+            href="https://www.mediafire.com/file/9nxkahixu1d67se/(mktbtypdf.com)-__أفراح-المقبرة_.pdf/file"
+            ><img src="/images/book11.jpg" alt="Book 1"
+          /></a>
+        </div>
+        <div class="novel-card">
+          <img src="/images/book12.jpg" alt="Book 2" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book13.jpg" alt="Book 2" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book14.jpg" alt="Book 3" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book15.jpg" alt="Book 2" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book21.jpg" alt="Book 4" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book22.jpg" alt="Book 2" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book23.jpg" alt="Book 3" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book24.jpg" alt="Book 2" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book25.jpg" alt="Book 4" />
+        </div>
+        <div class="novel-card">
+          <img src="/images/book26.jpg" alt="Book 2" />
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const btn = document.getElementById("theme-toggle");
+
+      if (localStorage.getItem("theme") === "dark") {
+        document.body.classList.add("dark-mode");
+        btn.textContent = "🌙";
+      }
+
+      btn.addEventListener("click", () => {
+        const isDark = document.body.classList.toggle("dark-mode");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+
+        btn.textContent = isDark ? "🌙" : "🌞";
+      });
+    </script>
+  </body>
+</html>
